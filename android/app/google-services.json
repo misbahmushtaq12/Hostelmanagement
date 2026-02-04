@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "611479204365",
+    "project_id": "hostel-management-fireba-3dee0",
+    "storage_bucket": "hostel-management-fireba-3dee0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611479204365:android:f19971f9b483007ffb1b44",
+        "android_client_info": {
+          "package_name": "com.example.hostelmanagementapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "611479204365-b38doo5gjjmsh110727571jdkdfjdffu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hostelmanagementapp",
+            "certificate_hash": "167d6aab70fb4e87c91014cc55a590bfb6209fc1"
+          }
+        },
+        {
+          "client_id": "611479204365-psnqsfmkdslqabce3d3n6jo7op4be8k0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV_Lu_NAtgcOBGiscfxRX_XwYV7MQ3TSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "611479204365-psnqsfmkdslqabce3d3n6jo7op4be8k0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
